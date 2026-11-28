@@ -1,11 +1,22 @@
 ---
 // Component Formatter, never run in the browser
 console.log('Hello Terminal');
+import { Font } from "astro:assets";
 ---
 
-<<html>
+<html>
+  <head>
+    <Font cssVariable="--roboto" preload />
+  </head>
   <body>
-    <h1>Hello, world</h1>
+    <div id="container">
+      <div id="sidebar">
+        <p>le sidebar</p>
+      </div>
+      <div id="main-body">
+        <h2>Snow and Flower and Drum n Bass</h2>
+      </div>
+    </div>
   </body>
 </html>
 <style>
