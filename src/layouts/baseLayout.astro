@@ -1,0 +1,23 @@
+---
+import Navbar from "../components/navigations.astro";
+import Sidebar from "../components/sidebar.astro";
+import "../styles/global.css";
+const { pageTitle } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{pageTitle}</title>
+  </head>
+  <body>
+    <div id="container">
+      <Navbar id="navbar" />
+      <Sidebar id="sidebar" />
+      <slot id="content" />
+    </div>
+  </body>
+</html>

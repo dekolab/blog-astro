@@ -1,0 +1,21 @@
+body {
+  background-color: black;
+  padding-left: 5%;
+  padding-right: 5%;
+}
+
+h1, h2, h3, h4, h5, h6, a, p {
+    color: pink;
+}
+
+
+#container {
+  display: grid;
+  grid-template: "navbar  navbar" 80px "sidebar content" 1fr / 240px 1fr;
+  min-height: 100vh;
+
+}
+
+#container div.navbar  { grid-area: navbar; }
+#container div.sidebar { grid-area: sidebar; }
+#container div.content { grid-area: content; }

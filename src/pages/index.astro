@@ -1,26 +1,8 @@
 ---
-// Component Formatter, never run in the browser
-console.log('Hello Terminal');
-import { Font } from "astro:assets";
+import BaseLayout from "../layouts/baseLayout.astro";
+const pageTitle = "Flower and Snow";
 ---
 
-<html>
-  <head>
-    <Font cssVariable="--roboto" preload />
-  </head>
-  <body>
-    <div id="container">
-      <div id="sidebar">
-        <p>le sidebar</p>
-      </div>
-      <div id="main-body">
-        <h2>Snow and Flower and Drum n Bass</h2>
-      </div>
-    </div>
-  </body>
-</html>
-<style>
-  h1 {
-    color: orange;
-  }
-</style>
+<BaseLayout pageTitle={pageTitle}>
+  <h2>Hana to, yuki to, drum and bass</h2>
+</BaseLayout>
